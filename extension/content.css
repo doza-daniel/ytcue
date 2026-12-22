@@ -1,0 +1,136 @@
+#movie_player .ytcue-panel {
+  position: absolute;
+  z-index: 60;
+  top: 52px;
+  left: 12px;
+  box-sizing: border-box;
+  max-width: calc(100% - 24px);
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 12px;
+  background: rgb(19 25 23 / 96%);
+  box-shadow: 0 4px 18px rgb(0 0 0 / 24%);
+  color: #f1f6f3;
+  font: 13px/1.4 system-ui, sans-serif;
+  text-align: left;
+  text-shadow: none;
+  direction: ltr;
+  transition: opacity 150ms ease;
+}
+
+#movie_player .ytcue-panel[hidden] {
+  display: none;
+}
+
+#movie_player.ytp-autohide .ytcue-panel:not(:hover):not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#movie_player .ytcue-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+#movie_player .ytcue-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #b0beb6;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.1px;
+  white-space: nowrap;
+}
+
+#movie_player .ytcue-label::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #78877f;
+  content: "";
+}
+
+#movie_player .ytcue-has-cue .ytcue-label::before {
+  background: #89efbd;
+}
+
+#movie_player .ytcue-time {
+  min-width: 76px;
+  padding: 0 4px;
+  color: #f1f6f3;
+  font: 600 13px/1.4 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#movie_player .ytcue-panel button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 30px;
+  min-height: 30px;
+  margin: 0;
+  padding: 5px 10px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 7px;
+  background: #29372f;
+  color: #f1f6f3;
+  font: 600 12px/1.4 system-ui, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#movie_player .ytcue-panel button:hover:not(:disabled) {
+  background: #3a4d41;
+}
+
+#movie_player .ytcue-panel .ytcue-set {
+  border-color: transparent;
+  background: #89efbd;
+  color: #12271b;
+}
+
+#movie_player .ytcue-panel .ytcue-set:hover:not(:disabled) {
+  background: #b1ffd5;
+}
+
+#movie_player .ytcue-panel .ytcue-clear {
+  padding-right: 8px;
+  padding-left: 8px;
+  border-color: transparent;
+  background: transparent;
+  color: #b0beb6;
+  font-size: 19px;
+  line-height: 1;
+}
+
+#movie_player .ytcue-panel button:focus-visible {
+  outline: 2px solid #f1f6f3;
+  outline-offset: 3px;
+}
+
+#movie_player .ytcue-panel button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#movie_player .ytcue-hint {
+  margin: 7px 0 0;
+  padding: 0;
+  color: #b0beb6;
+  font: 11px/1.4 system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #movie_player .ytcue-panel {
+    transition: none;
+  }
+}

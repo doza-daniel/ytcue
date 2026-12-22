@@ -1,0 +1,19 @@
+{
+  "name": "ytcue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Firefox extension for replaying YouTube videos from a saved cue.",
+  "scripts": {
+    "test": "node --test",
+    "lint": "web-ext lint --source-dir extension --warnings-as-errors",
+    "build": "web-ext build --source-dir extension --artifacts-dir dist --overwrite-dest",
+    "start": "web-ext run --source-dir extension --start-url https://www.youtube.com"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "web-ext": "^10.10.0"
+  }
+}
